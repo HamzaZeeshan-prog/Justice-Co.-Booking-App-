@@ -1,0 +1,42 @@
+[
+  {
+    "id": "lawyer_001",
+    "name": "Ayesha Khan",
+    "specialty": "Family Law",
+    "experienceYears": 11,
+    "bio": "Ayesha helps clients with family matters, including custody, divorce, and mediation.",
+    "initials": "AK"
+  },
+  {
+    "id": "lawyer_002",
+    "name": "Omar Farooq",
+    "specialty": "Corporate Law",
+    "experienceYears": 9,
+    "bio": "Omar advises businesses on contracts, company formation, and commercial compliance.",
+    "initials": "OF"
+  },
+  {
+    "id": "lawyer_003",
+    "name": "Sara Malik",
+    "specialty": "Criminal Defense",
+    "experienceYears": 13,
+    "bio": "Sara represents clients in criminal proceedings and protects their legal rights.",
+    "initials": "SM"
+  },
+  {
+    "id": "lawyer_004",
+    "name": "Bilal Ahmed",
+    "specialty": "Property Law",
+    "experienceYears": 8,
+    "bio": "Bilal handles property transfers, tenancy concerns, and real-estate documentation.",
+    "initials": "BA"
+  },
+  {
+    "id": "lawyer_005",
+    "name": "Hina Shah",
+    "specialty": "Employment Law",
+    "experienceYears": 10,
+    "bio": "Hina supports employees and employers with workplace disputes and agreements.",
+    "initials": "HS"
+  }
+]
